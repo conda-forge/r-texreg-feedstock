@@ -3,7 +3,7 @@
 
 package:
   name: r-texreg
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 862d2abbf6d91f589948820241dffa6064bc3b6349e5dc57b836dbcdb93ab7c0
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
